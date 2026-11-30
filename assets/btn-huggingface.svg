@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="52" viewBox="0 0 236 52" role="img" aria-label="Hugging Face">
+<style>
+.sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif} .mono{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+.blink{animation:blink 1.6s steps(2,start) infinite}
+@keyframes blink{to{visibility:hidden}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+.flow{stroke-dasharray:6 8;animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-28}}
+.rise{animation:rise .8s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important}}
+</style>
+
+<defs>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#6EF2C4"/><stop offset="1" stop-color="#8E7CFF"/>
+  </linearGradient>
+  <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#6EF2C4" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#6EF2C4" stop-opacity=".9"/>
+    <stop offset="1" stop-color="#8E7CFF" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="1.5" cy="1.5" r="1.2" fill="#ffffff" opacity=".06"/>
+  </pattern>
+  <radialGradient id="glow" cx=".85" cy=".2" r=".7">
+    <stop offset="0" stop-color="#8E7CFF" stop-opacity=".22"/>
+    <stop offset="1" stop-color="#8E7CFF" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glow2" cx=".05" cy=".95" r=".6">
+    <stop offset="0" stop-color="#6EF2C4" stop-opacity=".12"/>
+    <stop offset="1" stop-color="#6EF2C4" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect x=".75" y=".75" width="234.5" height="50.5" rx="26" fill="#0A0D14" stroke="url(#accent)" stroke-width="1.5"/>
+<circle cx="27" cy="26" r="15" fill="#0F1420" stroke="#1E2636"/>
+<text x="27" y="31" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#6EF2C4">HF</text>
+<text x="52" y="32" class="sans" font-size="17" font-weight="650" fill="#E8EDF5">Hugging Face</text>
+<text x="214" y="32" text-anchor="middle" class="sans" font-size="16" fill="#8A94A8">↗</text>
+
+</svg>
