@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-label="Micheal Ehab Tawfik — I train the models, then engineer the systems around them.">
+<style>
+.sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif} .mono{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+.blink{animation:blink 1.6s steps(2,start) infinite}
+@keyframes blink{to{visibility:hidden}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+.flow{stroke-dasharray:6 8;animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-28}}
+.rise{animation:rise .8s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important}}
+
+.heat{animation:heat 2.4s ease-in-out infinite}
+@keyframes heat{0%,100%{opacity:.12}45%{opacity:.9}}
+.scan{animation:scan 4s ease-in-out infinite}
+@keyframes scan{0%{transform:translateX(0)}50%{transform:translateX(228px)}100%{transform:translateX(0)}}
+.r1{animation-delay:.1s} .r2{animation-delay:.35s} .r3{animation-delay:.6s} .r4{animation-delay:.9s} .r5{animation-delay:1.2s}
+</style>
+
+<defs>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#6EF2C4"/><stop offset="1" stop-color="#8E7CFF"/>
+  </linearGradient>
+  <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#6EF2C4" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#6EF2C4" stop-opacity=".9"/>
+    <stop offset="1" stop-color="#8E7CFF" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="1.5" cy="1.5" r="1.2" fill="#ffffff" opacity=".06"/>
+  </pattern>
+  <radialGradient id="glow" cx=".85" cy=".2" r=".7">
+    <stop offset="0" stop-color="#8E7CFF" stop-opacity=".22"/>
+    <stop offset="1" stop-color="#8E7CFF" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glow2" cx=".05" cy=".95" r=".6">
+    <stop offset="0" stop-color="#6EF2C4" stop-opacity=".12"/>
+    <stop offset="1" stop-color="#6EF2C4" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="1280" height="520" rx="22" fill="#0A0D14"/>
+<rect width="1280" height="520" rx="22" fill="url(#dots)"/>
+<rect width="1280" height="520" rx="22" fill="url(#glow)"/>
+<rect width="1280" height="520" rx="22" fill="url(#glow2)"/>
+<rect x=".5" y=".5" width="1279" height="519" rx="22" fill="none" stroke="#1E2636"/>
+<g class="mono" font-size="15" letter-spacing="2.5" fill="#8A94A8">
+  <text x="64" y="74" class="rise r1">MICHEAL EHAB TAWFIK  /  AI · ML ENGINEER</text>
+  <text x="1216" y="74" text-anchor="end" class="rise r1">CAIRO · EG</text>
+</g>
+<line x1="64" y1="94" x2="1216" y2="94" stroke="#1E2636"/>
+<g class="sans" font-weight="800" letter-spacing="-1.5">
+  <text x="62" y="172" font-size="58" fill="#E8EDF5" class="rise r2">I train the models.</text>
+  <text x="62" y="240" font-size="58" fill="#E8EDF5" class="rise r3">Then I engineer the</text>
+  <text x="62" y="308" font-size="58" fill="url(#accent)" class="rise r3">systems around them.</text>
+</g>
+<text x="64" y="360" class="sans rise r4" font-size="20" fill="#8A94A8">Computer vision · NLP · agentic LLM systems · backend engineering</text>
+<g class="rise r5"><rect x="64" y="398" width="214" height="74" rx="12" fill="#0F1420" stroke="#1E2636"/><text x="82" y="432" class="sans" font-size="26" font-weight="700" fill="#FFB86B">TOP 20</text><text x="82" y="457" class="mono" font-size="13" fill="#8A94A8">Egypt AIC-4 · national</text></g><g class="rise r5"><rect x="292" y="398" width="214" height="74" rx="12" fill="#0F1420" stroke="#1E2636"/><text x="310" y="432" class="sans" font-size="26" font-weight="700" fill="#FFB86B">0.8001</text><text x="310" y="457" class="mono" font-size="13" fill="#8A94A8">macro ROC-AUC · knee MRI</text></g><g class="rise r5"><rect x="520" y="398" width="214" height="74" rx="12" fill="#0F1420" stroke="#1E2636"/><text x="538" y="432" class="sans" font-size="26" font-weight="700" fill="#FFB86B">96%</text><text x="538" y="457" class="mono" font-size="13" fill="#8A94A8">fine-tuned ViT-B/16</text></g>
+<g class="rise r4">
+  <text x="868" y="114" class="mono" font-size="13" letter-spacing="2" fill="#8A94A8">PATCHES → ATTENTION → AGENTS</text>
+  <rect x="868" y="136" width="28" height="28" rx="5" fill="#8E7CFF" opacity="0.10" class="heat" style="animation-delay:0.0s"/><rect x="902" y="136" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.17" class="heat" style="animation-delay:0.11s"/><rect x="936" y="136" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.22" class="heat" style="animation-delay:0.22s"/><rect x="970" y="136" width="28" height="28" rx="5" fill="#8E7CFF" opacity="0.25" class="heat" style="animation-delay:0.33s"/><rect x="1004" y="136" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.24" class="heat" style="animation-delay:0.44s"/><rect x="1038" y="136" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.21" class="heat" style="animation-delay:0.55s"/><rect x="1072" y="136" width="28" height="28" rx="5" fill="#8E7CFF" opacity="0.15" class="heat" style="animation-delay:0.66s"/><rect x="868" y="170" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.16" class="heat" style="animation-delay:0.17s"/><rect x="902" y="170" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.24" class="heat" style="animation-delay:0.28s"/><rect x="936" y="170" width="28" height="28" rx="5" fill="#8E7CFF" opacity="0.31" class="heat" style="animation-delay:0.39s"/><rect x="970" y="170" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.35" class="heat" style="animation-delay:0.5s"/><rect x="1004" y="170" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.34" class="heat" style="animation-delay:0.61s"/><rect x="1038" y="170" width="28" height="28" rx="5" fill="#8E7CFF" opacity="0.29" class="heat" style="animation-delay:0.72s"/><rect x="1072" y="170" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.22" class="heat" style="animation-delay:0.83s"/><rect x="868" y="204" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.20" class="heat" style="animation-delay:0.34s"/><rect x="902" y="204" width="28" height="28" rx="5" fill="#8E7CFF" opacity="0.29" class="heat" style="animation-delay:0.45s"/><rect x="936" y="204" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.38" class="heat" style="animation-delay:0.56s"/><rect x="970" y="204" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.44" class="heat" style="animation-delay:0.67s"/><rect x="1004" y="204" width="28" height="28" rx="5" fill="#8E7CFF" opacity="0.43" class="heat" style="animation-delay:0.78s"/><rect x="1038" y="204" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.36" class="heat" style="animation-delay:0.89s"/><rect x="1072" y="204" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.27" class="heat" style="animation-delay:1.0s"/><rect x="868" y="238" width="28" height="28" rx="5" fill="#8E7CFF" opacity="0.21" class="heat" style="animation-delay:0.51s"/><rect x="902" y="238" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.31" class="heat" style="animation-delay:0.62s"/><rect x="936" y="238" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.41" class="heat" style="animation-delay:0.73s"/><rect x="970" y="238" width="28" height="28" rx="5" fill="#8E7CFF" opacity="0.51" class="heat" style="animation-delay:0.84s"/><rect x="1004" y="238" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.49" class="heat" style="animation-delay:0.95s"/><rect x="1038" y="238" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.39" class="heat" style="animation-delay:1.06s"/><rect x="1072" y="238" width="28" height="28" rx="5" fill="#8E7CFF" opacity="0.29" class="heat" style="animation-delay:1.17s"/><rect x="868" y="272" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.20" class="heat" style="animation-delay:0.68s"/><rect x="902" y="272" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.29" class="heat" style="animation-delay:0.79s"/><rect x="936" y="272" width="28" height="28" rx="5" fill="#8E7CFF" opacity="0.38" class="heat" style="animation-delay:0.9s"/><rect x="970" y="272" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.44" class="heat" style="animation-delay:1.01s"/><rect x="1004" y="272" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.43" class="heat" style="animation-delay:1.12s"/><rect x="1038" y="272" width="28" height="28" rx="5" fill="#8E7CFF" opacity="0.36" class="heat" style="animation-delay:1.23s"/><rect x="1072" y="272" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.27" class="heat" style="animation-delay:1.34s"/><rect x="868" y="306" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.16" class="heat" style="animation-delay:0.85s"/><rect x="902" y="306" width="28" height="28" rx="5" fill="#8E7CFF" opacity="0.24" class="heat" style="animation-delay:0.96s"/><rect x="936" y="306" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.31" class="heat" style="animation-delay:1.07s"/><rect x="970" y="306" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.35" class="heat" style="animation-delay:1.18s"/><rect x="1004" y="306" width="28" height="28" rx="5" fill="#8E7CFF" opacity="0.34" class="heat" style="animation-delay:1.29s"/><rect x="1038" y="306" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.29" class="heat" style="animation-delay:1.4s"/><rect x="1072" y="306" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.22" class="heat" style="animation-delay:1.51s"/><rect x="868" y="340" width="28" height="28" rx="5" fill="#8E7CFF" opacity="0.10" class="heat" style="animation-delay:1.02s"/><rect x="902" y="340" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.17" class="heat" style="animation-delay:1.13s"/><rect x="936" y="340" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.22" class="heat" style="animation-delay:1.24s"/><rect x="970" y="340" width="28" height="28" rx="5" fill="#8E7CFF" opacity="0.25" class="heat" style="animation-delay:1.35s"/><rect x="1004" y="340" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.24" class="heat" style="animation-delay:1.46s"/><rect x="1038" y="340" width="28" height="28" rx="5" fill="#6EF2C4" opacity="0.21" class="heat" style="animation-delay:1.57s"/><rect x="1072" y="340" width="28" height="28" rx="5" fill="#8E7CFF" opacity="0.15" class="heat" style="animation-delay:1.68s"/>
+  <rect x="866" y="128" width="4" height="248" rx="2" fill="#6EF2C4" opacity=".85" class="scan"/>
+  <path d="M1106 252.0 C 1140 252.0, 1156 172.0, 1192 172.0" fill="none" stroke="url(#accent)" stroke-width="1.6" class="flow" style="animation-delay:0.0s"/><path d="M1106 252.0 C 1140 252.0, 1156 252.0, 1192 252.0" fill="none" stroke="url(#accent)" stroke-width="1.6" class="flow" style="animation-delay:0.3s"/><path d="M1106 252.0 C 1140 252.0, 1156 332.0, 1192 332.0" fill="none" stroke="url(#accent)" stroke-width="1.6" class="flow" style="animation-delay:0.6s"/><circle cx="1206" cy="172.0" r="13" fill="#0A0D14" stroke="#6EF2C4" stroke-width="2"/><circle cx="1206" cy="172.0" r="5" fill="#6EF2C4" class="pulse" style="animation-delay:0.0s"/><circle cx="1206" cy="252.0" r="13" fill="#0A0D14" stroke="#8E7CFF" stroke-width="2"/><circle cx="1206" cy="252.0" r="5" fill="#8E7CFF" class="pulse" style="animation-delay:0.5s"/><circle cx="1206" cy="332.0" r="13" fill="#0A0D14" stroke="#FFB86B" stroke-width="2"/><circle cx="1206" cy="332.0" r="5" fill="#FFB86B" class="pulse" style="animation-delay:1.0s"/>
+</g>
+<g class="rise r5">
+  <circle cx="873" cy="436" r="5" fill="#6EF2C4" class="blink"/>
+  <text x="888" y="441" class="mono" font-size="14" fill="#E8EDF5">now: multi-agent security framework</text>
+  <text x="888" y="462" class="mono" font-size="13" fill="#8A94A8">graduation project · 8-member team</text>
+</g>
+
+</svg>
