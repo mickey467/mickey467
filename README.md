@@ -183,6 +183,37 @@ flowchart LR
 
 <br/>
 
+<a href="https://github.com/mickey467/bella-home-assistant"><img src="assets/card-bella.svg" width="100%" alt="P/05 — Bella: Voice-Controlled Home Assistant. 11 ACK-confirmed tools, 42 pytest tests." /></a>
+
+<details>
+<summary><b>Engineering notes: Bella</b> &nbsp;<sub>voice pipeline · firmware · honest agent</sub></summary>
+
+
+```mermaid
+flowchart LR
+    mic["Microphone"] --> stt["Faster-Whisper<br/>local STT"]
+    stt --> agent["LLM agent<br/>11 Pydantic-validated tools"]
+    agent --> bt["BluetoothService<br/>waits for ACK"]
+    bt <-->|"ASCII over HC-05"| mcu["TM4C123GH6PM<br/>bare-metal C"]
+    mcu --> hw["Lamp & plug relays<br/>LM35 · door switch"]
+    agent --> tts["Piper<br/>local TTS"]
+```
+
+| | |
+|:--|:--|
+| **Problem** | Control real home appliances by voice: a lamp, a power plug, a temperature alarm and a door sensor. The assistant must never say something happened when it didn't. |
+| **Voice pipeline** | Speech-to-text (Faster-Whisper, int8 on CPU) and text-to-speech (Piper) both run locally. Only the transcript goes to the LLM. |
+| **Agent** | A tool-calling LLM via OpenRouter, limited to 11 typed, Pydantic-validated tools. Each state-changing tool waits for the microcontroller's ACK and reports `confirmed: true/false`, and the agent may only report success on a confirmed result. |
+| **Firmware** | Register-level C on the TM4C123GH6PM with no driver library: GPIO for the relays and reed switch, ADC0 for the LM35, UART1 to the HC-05 at 9600 baud, and polled SysTick timing. The over-temperature alarm is checked on the MCU, so it keeps working if the PC disconnects. |
+| **Engineering** | A simple newline-terminated ASCII protocol, ACK timeouts and auto-reconnect, and a mock board for running without hardware. It has a PySide6 desktop app plus voice and text CLIs, and 42 pytest tests. |
+| **Stack** | `Python` `Faster-Whisper` `Piper` `OpenRouter` `Pydantic` `PySerial` `PySide6` `Embedded C` `TM4C123` `HC-05` |
+
+→ [**github.com/mickey467/bella-home-assistant**](https://github.com/mickey467/bella-home-assistant)
+
+</details>
+
+<br/>
+
 <details>
 <summary><b>More builds</b> &nbsp;<sub>detection · NLP backend · desktop · hardware</sub></summary>
 

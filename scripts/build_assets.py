@@ -260,6 +260,19 @@ PROJECTS = [
         "metric": "96%",
         "mlabel": ["test accuracy", "22 classes · 5 epochs"],
     },
+    {
+        "slug": "bella",
+        "idx": "P/05",
+        "kind": "EMBEDDED SYSTEMS · VOICE AI · TM4C123 + BLUETOOTH",
+        "title": "Bella: Voice-Controlled Home Assistant",
+        "lines": [
+            "Speak to switch real appliances: local Whisper STT, a tool-calling agent,",
+            "bare-metal TM4C123 firmware over HC-05, replies spoken back with Piper.",
+        ],
+        "stack": "Faster-Whisper · Piper · OpenRouter LLM · Pydantic · PySerial · PySide6 · C",
+        "metric": "11 tools",
+        "mlabel": ["ACK-confirmed tools", "42 pytest tests"],
+    },
 ]
 
 
